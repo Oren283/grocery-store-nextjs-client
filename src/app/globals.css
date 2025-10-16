@@ -1,26 +1,42 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary: #02B290;
+  --color-secondary: #353535;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+.container{width: 96%; margin: auto;}
+.MuiTabs-list button{font-weight:600 !important;}
+.MuiTabs-list .Mui-selected{@apply !text-primary;}
+.MuiTabs-indicator{background-color: #02B290 !important;}
+.MuiTabScrollButton-root svg{font-size: 20px !important; width:30px !important; height:20px !important; font-size:38px !important;}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+.swiper-button-next:hover, .swiper-button-prev:hover{@apply !bg-primary}
+.swiper-button-next:hover svg, .swiper-button-prev:hover svg{color: #fff !important;}
+.swiper-button-next svg, .swiper-button-prev svg{color: #000 !important; width:15px !important;}
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+.btn-border-g{border:2px solid #02B290 !important; font-weight:600 !important;color:#02B290 !important;}
+.btn-border-g:hover{background:#02B290 !important; color:#fff !important; }
+
+hr{border-color: rgba(0,0,0.2) !important;}
+
+.btn-g{border:2px solid #02B290 !important; font-weight:600 !important;color:#fff !important; background:#02B290 !important; padding:8px 15px !important;}
+.btn-g:hover{ color:#fff !important; background:#353535 !important; }
+
+::-webkit-scrollbar{width: 8px !important; height: 8px !important;}
+::-webkit-scrollbar-track{background: #fff;}
+::-webkit-scrollbar-thumb{background: #02B290;}
+
+.scroll::-webkit-scrollbar-thumb{background:#ccc !important;}
+
+.MuiSvgIcon-root{fill: #02B290 !important;}
+.MuiFormGroup-root .MuiTypography-root{font-size:14px !important;}
+.MuiFormGroup-root .Mui-checked .MuiSvgIcon-root{fill: #02B290 !important;}
+.MuiFormGroup-root .MuiFormControlLabel-root .MuiCheckbox-root{padding:5px !important; padding-left:10px !important;}
+
+
+.ReactCollapse--collapse { transition: height 340ms;}
+
+.range-slider{height: 5px !important;}
+.range-slider .range-slider__thumb,.range-slider .range-slider__range{@apply !bg-primary}
+.range-slider .range-slider__thumb{width: 15px !important; height: 15px !important;}
