@@ -33,10 +33,14 @@ hr{border-color: rgba(0,0,0.2) !important;}
 .MuiFormGroup-root .MuiTypography-root{font-size:14px !important;}
 .MuiFormGroup-root .Mui-checked .MuiSvgIcon-root{fill: #02B290 !important;}
 .MuiFormGroup-root .MuiFormControlLabel-root .MuiCheckbox-root{padding:5px !important; padding-left:10px !important;}
-
+.ratingFilter .MuiCheckbox-root{padding-left:0px !important;}
 
 .ReactCollapse--collapse { transition: height 340ms;}
 
 .range-slider{height: 5px !important;}
 .range-slider .range-slider__thumb,.range-slider .range-slider__range{@apply !bg-primary}
 .range-slider .range-slider__thumb{width: 15px !important; height: 15px !important;}
+
+.MuiList-root li{font-size:15px !important;}
+
+.MuiPaginationItem-circular.Mui-selected{background-color: #02B290 !important; color:#fff !important;}
